@@ -2,6 +2,8 @@
 
 **Currently offline:** The bot was previously deployed on Render, but the hosted service is no longer running. The [previous Telegram bot](https://t.me/RedditFetch_bot) is a historical reference, not an active demo. To use the project, run your own instance with the instructions below.
 
+**Demo video (46 s):** [watch in the browser](https://drive.google.com/file/d/1YkasEgNtybTDu0Y3SYn6rToS5Ca4Jbdt/view). It shows one question traced through parsing, community selection, Reddit retrieval and Gemini summarization. Source and evidence notes are in [`demo/`](demo/).
+
 Reddit Digest is an AI-powered Telegram bot that helps users stay updated on topics they care about by collecting Reddit discussions, extracting relevant posts and comments, and generating concise AI summaries.
 
 The project was built as a personal software engineering project focused on real-world API integration, AI summarization, user preferences, scheduling, logging, and retrieval-quality improvements.

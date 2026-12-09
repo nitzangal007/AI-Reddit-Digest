@@ -1,0 +1,78 @@
+[
+ {
+  "step": "USER",
+  "message": "What's new with ChatGPT this week?"
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "ChatGPT",
+  "query": "What's new with ChatGPT this week?",
+  "limit": 10,
+  "time_filter": "week",
+  "with_comments": true
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "OpenAI",
+  "query": "What's new with ChatGPT this week?",
+  "limit": 10,
+  "time_filter": "week",
+  "with_comments": true
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "LocalLLaMA",
+  "query": "What's new with ChatGPT this week?",
+  "limit": 10,
+  "time_filter": "week",
+  "with_comments": true
+ },
+ {
+  "step": "gemini",
+  "topic": "ai",
+  "time_range": "week",
+  "intent": "news",
+  "posts": 15,
+  "is_followup": false,
+  "follow_type": "new_query",
+  "previous_question": ""
+ },
+ {
+  "step": "USER",
+  "message": "same but for this month"
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "ChatGPT",
+  "query": "same but for this month",
+  "limit": 5,
+  "time_filter": "month",
+  "with_comments": true
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "OpenAI",
+  "query": "same but for this month",
+  "limit": 5,
+  "time_filter": "month",
+  "with_comments": true
+ },
+ {
+  "step": "reddit_search",
+  "subreddit": "LocalLLaMA",
+  "query": "same but for this month",
+  "limit": 5,
+  "time_filter": "month",
+  "with_comments": true
+ },
+ {
+  "step": "gemini",
+  "topic": "ai",
+  "time_range": "month",
+  "intent": "news",
+  "posts": 10,
+  "is_followup": true,
+  "follow_type": "time_change",
+  "previous_question": "What's new with ChatGPT this week?"
+ }
+]
