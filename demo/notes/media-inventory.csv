@@ -1,0 +1,2 @@
+file,width,height,fps,duration_s,video,audio,acquisition,notes
+AI-Reddit-Digest-Demo-Video.mp4,1080,1920,30,46.0,"H.264 yuv420p, CRF 16, 1380 frames","AAC 192 kb/s, 48 kHz stereo",Native Remotion render of vector/HTML scenes; no screen recordings and no upscaling,"Music muxed directly with FFmpeg (npm run final). -15.6 LUFS integrated, -2.0 dBTP. Full decode passed (media-report.json). SHA-256 4ce76d8bacbf455fcb43251f1942922d911cf460e317fe9ea21701db1fe2cb20"

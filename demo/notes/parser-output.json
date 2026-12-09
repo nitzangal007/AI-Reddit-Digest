@@ -1,0 +1,53 @@
+{
+  "repo_commit": "54f13c9a1e0ed7a9db421bbc46be172e7d712aa5",
+  "routed": {
+    "query": "What's new with ChatGPT this week?",
+    "topic": "ai",
+    "intent": "news",
+    "time_range": "week",
+    "entities": [
+      "chatgpt"
+    ],
+    "confidence": "high",
+    "subreddits": [
+      "ChatGPT",
+      "OpenAI",
+      "LocalLLaMA",
+      "MachineLearning"
+    ]
+  },
+  "followup": {
+    "previous": "What's new with ChatGPT this week?",
+    "message": "same but for this month",
+    "classified_as": "time_change",
+    "topic": "ai",
+    "intent": "news",
+    "time_range": "month",
+    "entities": [
+      "chatgpt"
+    ],
+    "confidence": "high",
+    "subreddits": [
+      "ChatGPT",
+      "OpenAI",
+      "LocalLLaMA",
+      "MachineLearning"
+    ]
+  },
+  "unknown": {
+    "query": "Is the new Zorblax keyboard worth it?",
+    "topic": "tech",
+    "intent": "shopping",
+    "time_range": "day",
+    "entities": [],
+    "confidence": "default",
+    "subreddits": [
+      "technology",
+      "gadgets",
+      "hardware",
+      "software",
+      "TechNewsToday"
+    ],
+    "note": "confidence=default -> conversation.process_message runs global_search; if it returns 0 posts, get_safe_fallback_response() is returned. The empty search result is simulated in the film (no live API call)."
+  }
+}

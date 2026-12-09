@@ -1,0 +1,8 @@
+# The repository root ignores *.md; documentation in this folder is meant to be tracked.
+!*.md
+
+# Build output and generated files
+video-source/node_modules/
+video-source/out/
+video-source/review/
+video-source/public/audio/

@@ -1,0 +1,32 @@
+{
+  "name": "ai-reddit-digest-recruiter-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "studio": "node tools/ensure-audio.mjs && remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "audio": "node tools/ensure-audio.mjs --force",
+    "review": "node tools/ensure-audio.mjs && node review.mjs DigestRecruiter",
+    "render": "node tools/ensure-audio.mjs && node render.mjs DigestRecruiter out/ai-reddit-digest-recruiter-1080x1920.mp4 1",
+    "render:4k": "node tools/ensure-audio.mjs && node render.mjs DigestRecruiter out/ai-reddit-digest-recruiter-2160x3840.mp4 2",
+    "final": "node tools/ensure-audio.mjs && node tools/final.mjs"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.530"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.530",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "typescript": "5.9.3"
+  },
+  "description": "Recruiter demo film for AI Reddit Digest (Remotion). See ../README.md."
+}
